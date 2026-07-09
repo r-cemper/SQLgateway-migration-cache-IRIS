@@ -36,7 +36,7 @@ docker-compose build
 docker-compose up
 ```
   - Wait for confirmation from your containers container:  **ready to accept connections**
-  - The first pull for DB2 may take quite some time for the upload
+  - The first pull for CACHE may take quite some time for the upload
 
 3.   **Connection to CACHÈ**: 
         - host: container cache 
